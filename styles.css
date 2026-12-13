@@ -550,6 +550,67 @@ button:focus-visible {
   gap: 6px;
 }
 
+/* Store CTA Buttons inside Product Card */
+.store-actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.btn--store {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 16px;
+  font-size: 0.93rem;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  text-decoration: none;
+  border: 1.5px solid transparent;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+
+.btn--store:active {
+  transform: translateY(1px);
+}
+
+.btn--chrome {
+  background-color: var(--brand-navy);
+  color: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn--chrome:hover {
+  background-color: var(--brand-primary);
+  color: #ffffff;
+}
+
+.product-card--emerald .btn--chrome:hover {
+  background-color: var(--brand-emerald);
+  color: #ffffff;
+}
+
+.btn--edge {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+
+.btn--edge:hover {
+  background-color: var(--bg-subtle);
+  color: var(--text-primary);
+  border-color: #64748b;
+}
+
+.store-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
 /* Info Cards (Privacy / Billing / Support) */
 .pillars-grid {
   display: grid;
@@ -935,6 +996,12 @@ button:focus-visible {
 }
 
 /* Responsive Breakpoints */
+@media (min-width: 480px) {
+  .store-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (min-width: 640px) {
   .trust-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));

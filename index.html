@@ -4,10 +4,175 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Brand name can be updated globally by replacing "KamoLabs" -->
-  <title>KamoLabs — Privacy-First Chrome &amp; Edge Browser Extensions</title>
-  <meta name="description" content="KamoLabs builds fast, privacy-first Chrome and Microsoft Edge extensions that run 100% locally in your browser with zero cloud data collection. Creators of LaunchCheck and GridSnap.">
+  <title>KamoLabs — Privacy-First Chrome &amp; Edge Browser Extensions (LaunchCheck &amp; GridSnap)</title>
+  <meta name="description" content="KamoLabs builds fast, privacy-first Chrome and Microsoft Edge extensions that run 100% locally with free core features and zero cloud data collection. Install LaunchCheck (SEO, OGP &amp; Broken Link Audit) and GridSnap (Table &amp; List to Excel/CSV).">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1d4ed8">
+  <link rel="canonical" href="https://kamolabs.github.io/">
+
+  <!-- Open Graph / Social Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KamoLabs">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://kamolabs.github.io/">
+  <meta property="og:title" content="KamoLabs — Privacy-First Chrome &amp; Edge Extensions (LaunchCheck &amp; GridSnap)">
+  <meta property="og:description" content="Free core features, 100% local in-browser execution, zero cloud data collection. Install LaunchCheck (SEO, OGP &amp; Broken Link Side Panel) and GridSnap (Instant Table &amp; List to Excel/CSV) on Chrome and Edge.">
+  <meta property="og:image" content="https://kamolabs.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="KamoLabs — Privacy-First Chrome and Microsoft Edge Extensions: LaunchCheck and GridSnap">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KamoLabs — Privacy-First Chrome &amp; Edge Extensions">
+  <meta name="twitter:description" content="Fast Chrome &amp; Edge extensions running 100% locally with free core features and zero cloud tracking. LaunchCheck (SEO/OGP Audit) &amp; GridSnap (Table/List to Excel/CSV).">
+  <meta name="twitter:image" content="https://kamolabs.github.io/og-image.png">
+  <meta name="twitter:image:alt" content="KamoLabs — LaunchCheck and GridSnap browser extensions">
+
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d4ed8'/%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='6' y='6' width='8' height='8' rx='2'/%3E%3Crect x='18' y='6' width='8' height='8' rx='2'/%3E%3Crect x='6' y='18' width='8' height='8' rx='2'/%3E%3Cpath d='M22 18v8M18 22h8'/%3E%3C/g%3E%3C/svg%3E">
   <link rel="stylesheet" href="./styles.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://kamolabs.github.io/#organization",
+        "name": "KamoLabs",
+        "url": "https://kamolabs.github.io/",
+        "email": "kamolabs.dev@gmail.com",
+        "description": "Independent browser extension studio building fast, privacy-first Chrome and Microsoft Edge extensions that run 100% locally in the browser with zero cloud data collection."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://kamolabs.github.io/#website",
+        "url": "https://kamolabs.github.io/",
+        "name": "KamoLabs",
+        "publisher": {
+          "@id": "https://kamolabs.github.io/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://kamolabs.github.io/#launchcheck",
+        "name": "LaunchCheck — Pre-Publish SEO, OGP & Broken Link Side Panel",
+        "alternateName": "LaunchCheck",
+        "applicationCategory": "BrowserApplication",
+        "applicationSubCategory": "DeveloperApplication",
+        "operatingSystem": "Google Chrome, Microsoft Edge (Windows, macOS, Linux)",
+        "softwareVersion": "1.0.0",
+        "isAccessibleForFree": true,
+        "url": "https://kamolabs.github.io/#product-launchcheck",
+        "downloadUrl": "https://chromewebstore.google.com/detail/elnemnhcccehlgpnffgmcghhbfcnobom",
+        "installUrl": [
+          "https://chromewebstore.google.com/detail/elnemnhcccehlgpnffgmcghhbfcnobom",
+          "https://microsoftedge.microsoft.com/addons/detail/cighicogdcicdcihhihhnndhepmoehob"
+        ],
+        "sameAs": [
+          "https://chromewebstore.google.com/detail/elnemnhcccehlgpnffgmcghhbfcnobom",
+          "https://microsoftedge.microsoft.com/addons/detail/cighicogdcicdcihhihhnndhepmoehob"
+        ],
+        "image": "https://kamolabs.github.io/og-image.png",
+        "description": "Free core pre-publish SEO audit, live Open Graph & X social card preview, heading hierarchy, image alt inspection, and broken link checker in the browser Side Panel. Runs 100% locally in your browser with zero cloud data collection or sign-up required.",
+        "featureList": [
+          "Free core SEO meta, OGP/X social card preview, H1-H6 heading tree, image alt audit, and quick link check",
+          "100% local in-browser processing with zero cloud uploads or telemetry",
+          "Manifest V3 Side Panel workflow for Google Chrome and Microsoft Edge",
+          "Optional Pro tier for unlimited broken link scanning, 20-URL batch auditor, and Markdown/CSV/PDF report exports"
+        ],
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Core Plan",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "description": "Free forever core SEO, OGP card preview, heading & image alt audit, and quick link check running 100% locally."
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro Monthly",
+            "price": "4.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "description": "Unlimited full-page link scanning, 20-URL batch auditor, and client-ready report exports."
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro Lifetime",
+            "price": "14.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "description": "One-time lifetime Pro license for LaunchCheck."
+          }
+        ],
+        "publisher": {
+          "@id": "https://kamolabs.github.io/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://kamolabs.github.io/#gridsnap",
+        "name": "GridSnap — Instant Table & List to Excel/CSV Extractor",
+        "alternateName": "GridSnap",
+        "applicationCategory": "BrowserApplication",
+        "applicationSubCategory": "UtilitiesApplication",
+        "operatingSystem": "Google Chrome, Microsoft Edge (Windows, macOS, Linux)",
+        "softwareVersion": "1.0.0",
+        "isAccessibleForFree": true,
+        "url": "https://kamolabs.github.io/#product-gridsnap",
+        "downloadUrl": "https://chromewebstore.google.com/detail/dmeenolffldomgjianlhpdpnndfgldka",
+        "installUrl": [
+          "https://chromewebstore.google.com/detail/dmeenolffldomgjianlhpdpnndfgldka",
+          "https://microsoftedge.microsoft.com/addons/detail/bglpdpmggcjlnplolnghpfghffmfnnpb"
+        ],
+        "sameAs": [
+          "https://chromewebstore.google.com/detail/dmeenolffldomgjianlhpdpnndfgldka",
+          "https://microsoftedge.microsoft.com/addons/detail/bglpdpmggcjlnplolnghpfghffmfnnpb"
+        ],
+        "image": "https://kamolabs.github.io/og-image.png",
+        "description": "Extract HTML tables and repeating card lists into clean Google Sheets clipboard TSV, UTF-8 CSV, native Excel (.xlsx), JSON, or Markdown with link and image URLs. Free core features with 100% local in-browser processing and zero cloud uploads.",
+        "featureList": [
+          "Free core auto-detection of HTML tables and repeating DOM lists, visual element picker, Google Sheets TSV copy, and UTF-8 CSV download",
+          "100% local in-browser processing with zero cloud data collection or login required",
+          "Smart extraction of visible text alongside hidden link href and image src URLs",
+          "Optional Pro tier for unlimited rows, multi-page auto-pagination & infinite scroll collector, native Excel (.xlsx), JSON/Markdown export, and 1-click data cleaners"
+        ],
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Core Plan",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "description": "Free forever HTML table and repeating list detection, visual picker, clipboard TSV copy, and CSV export running 100% locally."
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro Monthly",
+            "price": "4.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "description": "Unlimited rows, auto-pagination/infinite scroll collection, native Excel (.xlsx), JSON/Markdown export, and data cleaners."
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro Lifetime",
+            "price": "14.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "description": "One-time lifetime Pro license for GridSnap."
+          }
+        ],
+        "publisher": {
+          "@id": "https://kamolabs.github.io/#organization"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -164,6 +329,27 @@
                 <span>Secure checkout via Stripe &amp; ExtensionPay &middot; 14-day refund guarantee</span>
               </p>
             </div>
+
+            <div class="store-actions" aria-label="Install LaunchCheck">
+              <a class="btn--store btn--chrome" href="https://chromewebstore.google.com/detail/elnemnhcccehlgpnffgmcghhbfcnobom" target="_blank" rel="noopener noreferrer">
+                <svg class="store-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <line x1="21.17" y1="8" x2="12" y2="8"></line>
+                  <line x1="3.95" y1="6.06" x2="8.54" y2="14"></line>
+                  <line x1="10.88" y1="21.94" x2="15.46" y2="14"></line>
+                </svg>
+                <span>Add to Chrome</span>
+              </a>
+              <a class="btn--store btn--edge" href="https://microsoftedge.microsoft.com/addons/detail/cighicogdcicdcihhihhnndhepmoehob" target="_blank" rel="noopener noreferrer">
+                <svg class="store-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M2 12h20"></path>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                <span>Get it on Edge</span>
+              </a>
+            </div>
           </article>
 
           <!-- Product 2: GridSnap -->
@@ -224,6 +410,27 @@
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
                 <span>Secure checkout via Stripe &amp; ExtensionPay &middot; 14-day refund guarantee</span>
               </p>
+            </div>
+
+            <div class="store-actions" aria-label="Install GridSnap">
+              <a class="btn--store btn--chrome" href="https://chromewebstore.google.com/detail/dmeenolffldomgjianlhpdpnndfgldka" target="_blank" rel="noopener noreferrer">
+                <svg class="store-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <line x1="21.17" y1="8" x2="12" y2="8"></line>
+                  <line x1="3.95" y1="6.06" x2="8.54" y2="14"></line>
+                  <line x1="10.88" y1="21.94" x2="15.46" y2="14"></line>
+                </svg>
+                <span>Add to Chrome</span>
+              </a>
+              <a class="btn--store btn--edge" href="https://microsoftedge.microsoft.com/addons/detail/bglpdpmggcjlnplolnghpfghffmfnnpb" target="_blank" rel="noopener noreferrer">
+                <svg class="store-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M2 12h20"></path>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                <span>Get it on Edge</span>
+              </a>
             </div>
           </article>
         </div>
